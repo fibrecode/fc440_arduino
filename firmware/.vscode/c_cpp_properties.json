@@ -478,6 +478,8 @@
                 "-march=armv6-m",
                 "-mcpu=cortex-m0plus",
                 "-mthumb",
+                "-iprefixC:/Users/rainer/.platformio/packages/framework-arduinopico",
+                "@C:/Users/rainer/.platformio/packages/framework-arduinopico/lib/platform_inc.txt",
                 ""
             ]
         }
